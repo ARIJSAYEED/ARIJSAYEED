@@ -1,7 +1,10 @@
 <div align="center">
 
-<!-- HEADER: change the text= value to edit the name -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0,12,20&section=header&text=MD.%20ABDUR%20RAHMAN%20IBNE%20JASHIM&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Md. Abdur Rahman Ibne Jashim" />
+<img src="https://raw.githubusercontent.com/ARIJSAYEED/ARIJSAYEED/main/cover.jpg" width="100%" style="border-radius:12px;" alt="Cover banner" />
+
+<br/><br/>
+
+# MD. ABDUR RAHMAN IBNE JASHIM
 
 <a href="https://github.com/ARIJSAYEED">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=620&height=40&lines=Full+Stack+Developer+%7C+MERN+Stack;React+specialist+with+a+frontend+focus;Building+clean%2C+thoughtful+interfaces" alt="Full Stack Developer, MERN Stack, React specialist" />
